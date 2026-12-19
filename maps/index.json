@@ -1,0 +1,109 @@
+[
+  {
+    "origin": "mix",
+    "path": "1098b6556114e5a6da206efc9090852cca4c96c2b683a399cd05aae75a416fa7.json.gz",
+    "name": "xmp32s8",
+    "title": "冰天雪地",
+    "hash": "1098b6556114e5a6da206efc9090852cca4c96c2b683a399cd05aae75a416fa7",
+    "theater": "snow",
+    "width": 90,
+    "height": 110,
+    "players": 8,
+    "ore": 1488,
+    "structures": 0,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "ra2",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [
+      "meatgrind"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:ra2",
+    "checksum": "f6645f338005d4a69a745fbbeab2168a11b66a42317ac57751777e69ac16c05f"
+  },
+  {
+    "origin": "mix",
+    "path": "aa6c1300fc1eeec7e4e39157d7f064a59b7e209955125fe4045d1674f305f98e.json.gz",
+    "name": "xmp22s8",
+    "title": "北极圈",
+    "hash": "aa6c1300fc1eeec7e4e39157d7f064a59b7e209955125fe4045d1674f305f98e",
+    "theater": "snow",
+    "width": 155,
+    "height": 83,
+    "players": 8,
+    "ore": 1129,
+    "structures": 32,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "ra2",
+    "modes": [
+      "standard",
+      "navalwar"
+    ],
+    "modeTags": [
+      "teamgame",
+      "airwar",
+      "nukewar"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:ra2",
+    "checksum": "130829226d14af9f1482b99845ee45397cad9b1469ddb9d2177debc461b64f8b"
+  },
+  {
+    "origin": "mix",
+    "path": "208cd7fa71dc827cf58a5d7a8bb27b7da24e5a1cbca195290e317f8bd4c072ce.json.gz",
+    "name": "xmp08t2",
+    "title": "湖泊之战",
+    "hash": "208cd7fa71dc827cf58a5d7a8bb27b7da24e5a1cbca195290e317f8bd4c072ce",
+    "theater": "temperate",
+    "width": 40,
+    "height": 80,
+    "players": 2,
+    "ore": 306,
+    "structures": 0,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "ra2",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [
+      "meatgrind"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:ra2",
+    "checksum": "9d58cac9ae7ba4b02187fbadebc408f8e85b35d45121d27f7ea5af03455e4af0"
+  },
+  {
+    "origin": "mix",
+    "path": "fda257a6b0cdf0a91260aaf251127efc75ad626cfa84eed0d9a898b228b7249f.json.gz",
+    "name": "xmp06t2",
+    "title": "城市突击战",
+    "hash": "fda257a6b0cdf0a91260aaf251127efc75ad626cfa84eed0d9a898b228b7249f",
+    "theater": "temperate",
+    "width": 52,
+    "height": 53,
+    "players": 2,
+    "ore": 254,
+    "structures": 38,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "ra2",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [
+      "meatgrind"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:ra2",
+    "checksum": "19b84ea303d5cb81bee98570fb5215b876b42d2a3e2c58f707fe7d10de7fa319"
+  }
+]
