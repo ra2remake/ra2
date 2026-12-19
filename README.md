@@ -1,6 +1,6 @@
 # 原版国家与单位 MOD
 
-`index.ts` 导出 `roster` 与 `mapSource`，标识 `ww:ra2`。需要 `ww:mechanics`。`simulation.json` 是规范化的国家、产品、单位、武器和玩法定义，独立于美术。`maps/index.json` 索引冰天雪地、北极圈、湖泊之战、城市突击战。每张地图正文位于 `maps/<hash>.json.gz`，按本地数据单独复制。对应图像和地形预览在 `assets/ra2`。
+`index.ts` 导出 `roster` 与 `mapSource`，标识 `ww:ra2`。需要 `ww:mechanics`。`simulation.json` 是规范化的国家、产品、单位、武器和玩法定义，独立于美术。`maps/index.json` 索引冰天雪地、北极圈、湖泊之战、城市突击战。工作区从私有 `assets/ra2/logic` 读取地图正文，从 `assets/ra2/maps` 读取场景和预览。
 
 在父目录运行 `npm run simulate -- ra2 xmp08t2 600`。只需要原版时，取本包和基础玩法的 simulation 数据，叠加选中地图，由 `buildWorld` 构建。扩展单位不应直接写回原版。
 
