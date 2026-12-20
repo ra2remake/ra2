@@ -299,7 +299,7 @@
         "cost": 1500,
         "armor": "none",
         "sight": 8,
-        "speed": 800,
+        "speed": 320,
         "movement": "foot",
         "immune": false,
         "weapons": [
@@ -1169,12 +1169,13 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "manual-fire",
           "artillery",
           "bonus-unit",
           "crusher",
           "bombable"
         ],
-        "windup": 60
+        "windup": 50
       },
       "zep": {
         "hp": 2000,
@@ -1341,6 +1342,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "manual-fire",
           "artillery",
           "bombable"
         ],
@@ -1936,7 +1938,7 @@
         "cost": 1200,
         "armor": "light",
         "sight": 8,
-        "speed": 2240,
+        "speed": 1792,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -1957,7 +1959,7 @@
         "cost": 50,
         "armor": "light",
         "sight": 2,
-        "speed": 1920,
+        "speed": 1229,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -1968,7 +1970,8 @@
         "rateDown": 0,
         "tags": [
           "psi-immune",
-          "bombable"
+          "bombable",
+          "carrier-plane"
         ],
         "windup": 0
       },
@@ -1995,7 +1998,7 @@
         "cost": 50,
         "armor": "light",
         "sight": 2,
-        "speed": 1920,
+        "speed": 1229,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2006,7 +2009,8 @@
         "rateDown": 0,
         "tags": [
           "psi-immune",
-          "bombable"
+          "bombable",
+          "carrier-plane"
         ],
         "windup": 0
       },
@@ -2053,7 +2057,7 @@
         "cost": 1200,
         "armor": "light",
         "sight": 8,
-        "speed": 2240,
+        "speed": 1792,
         "movement": "air",
         "immune": true,
         "weapons": [
@@ -2517,7 +2521,8 @@
         "tags": [
           "spyable",
           "bombable",
-          "superweapon"
+          "superweapon",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -2572,7 +2577,8 @@
         "tags": [
           "spyable",
           "bombable",
-          "superweapon"
+          "superweapon",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -2609,7 +2615,8 @@
         "tags": [
           "spyable",
           "bombable",
-          "superweapon"
+          "superweapon",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -2945,7 +2952,8 @@
         "tags": [
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3080,7 +3088,8 @@
         "tags": [
           "spyable",
           "bombable",
-          "superweapon"
+          "superweapon",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3227,7 +3236,8 @@
         "rateDown": 0,
         "tags": [
           "gap",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3330,7 +3340,8 @@
           "turret",
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3349,7 +3360,8 @@
         "tags": [
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3368,7 +3380,8 @@
         "tags": [
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3387,7 +3400,8 @@
         "tags": [
           "insignificant",
           "tech-site",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3405,7 +3419,8 @@
         "rateDown": 0,
         "tags": [
           "cloner",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -3423,7 +3438,8 @@
         "rateDown": 0,
         "tags": [
           "purifier",
-          "bombable"
+          "bombable",
+          "psi-immune"
         ],
         "windup": 0
       },
@@ -12155,7 +12171,12 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "airWing": {
+          "type": "hornet",
+          "size": 3,
+          "rebuild": 450
+        }
       },
       "v3": {
         "turnRate": 5,
@@ -12552,7 +12573,13 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "airWing": {
+          "type": "asw",
+          "size": 1,
+          "rebuild": 450,
+          "weapon": "gun:aswlauncher"
+        }
       },
       "sub": {
         "landTarget": "never",
@@ -15123,7 +15150,13 @@
         "antiAir": [],
         "ammo": 0,
         "reload": 36,
-        "grants": []
+        "grants": [],
+        "airWing": {
+          "type": "asw",
+          "size": 1,
+          "rebuild": 450,
+          "weapon": "gun:aswlauncher"
+        }
       },
       "orca": {
         "landTarget": "both",
@@ -15352,7 +15385,7 @@
       "asw": {
         "landTarget": "never",
         "waterTarget": "submerged",
-        "sensors": 0,
+        "sensors": 8,
         "group": "aircraft",
         "faction": "allies",
         "countries": [],
@@ -15401,19 +15434,25 @@
         "special": "",
         "charge": 900,
         "range": 5,
-        "secondary": "gun:aswcollision",
+        "secondary": "",
         "alternate": "",
         "occupy": "",
         "trainable": true,
-        "veteranAbilities": [],
-        "eliteAbilities": [],
+        "veteranAbilities": [
+          "stronger",
+          "firepower"
+        ],
+        "eliteAbilities": [
+          "stronger",
+          "firepower"
+        ],
         "elite": "",
         "eliteSecondary": "",
         "eliteOccupy": "",
         "eliteStages": [],
         "eliteAntiAir": [],
         "antiAir": [],
-        "ammo": 1,
+        "ammo": 3,
         "reload": 270,
         "grants": []
       },
@@ -20641,7 +20680,7 @@
         "deploy": "",
         "bonus": "",
         "income": 20,
-        "incomeDelay": 500,
+        "incomeDelay": 313,
         "initial": 1000,
         "storage": 0,
         "worker": "",
@@ -37869,14 +37908,15 @@
         "homing": false
       },
       "gun:v3launcher": {
+        "missile": "v3rocket",
         "effect": "damage",
         "damage": 200,
-        "rof": 150,
+        "rof": 300,
         "range": 460800,
         "mode": "damage",
-        "speed": 3840,
+        "speed": 1920,
         "flight": {
-          "acceleration": 40,
+          "acceleration": 10,
           "altitude": 76800
         },
         "unlimited": false,
@@ -37904,14 +37944,15 @@
         "homing": false
       },
       "gun:v3launchere": {
+        "missile": "v3rocket",
         "effect": "damage",
         "damage": 400,
-        "rof": 150,
+        "rof": 300,
         "range": 460800,
         "mode": "damage",
-        "speed": 3840,
+        "speed": 1920,
         "flight": {
-          "acceleration": 40,
+          "acceleration": 10,
           "altitude": 76800
         },
         "unlimited": false,
@@ -37942,12 +37983,12 @@
         "effect": "damage",
         "damage": 250,
         "rof": 50,
-        "range": 38400,
+        "range": 0,
         "mode": "damage",
         "speed": 5120,
         "unlimited": false,
-        "radius": 51200,
-        "edgePercent": 50,
+        "radius": 102400,
+        "edgePercent": 15,
         "verses": {
           "none": 100,
           "flak": 100,
@@ -37967,18 +38008,19 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "singleBlast": true
       },
       "gun:blimpbombe": {
         "effect": "damage",
         "damage": 250,
         "rof": 50,
-        "range": 38400,
+        "range": 0,
         "mode": "damage",
         "speed": 5120,
         "unlimited": false,
-        "radius": 51200,
-        "edgePercent": 50,
+        "radius": 102400,
+        "edgePercent": 15,
         "verses": {
           "none": 100,
           "flak": 100,
@@ -37998,7 +38040,8 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": false,
+        "singleBlast": true
       },
       "gun:dronejump": {
         "effect": "infest",
@@ -38373,12 +38416,13 @@
         "homing": true
       },
       "gun:dredlauncher": {
+        "missile": "dmisl",
         "effect": "damage",
         "damage": 300,
-        "rof": 50,
+        "rof": 308,
         "range": 640000,
         "mode": "damage",
-        "speed": 12800,
+        "speed": 1920,
         "unlimited": false,
         "radius": 38400,
         "edgePercent": 25,
@@ -38401,15 +38445,17 @@
         "burst": 2,
         "delay": 3,
         "minimum": 204800,
-        "homing": false
+        "homing": false,
+        "windup": 50
       },
       "gun:dredlaunchere": {
+        "missile": "dmisl",
         "effect": "damage",
         "damage": 600,
-        "rof": 50,
+        "rof": 308,
         "range": 640000,
         "mode": "damage",
-        "speed": 12800,
+        "speed": 1920,
         "unlimited": false,
         "radius": 76800,
         "edgePercent": 50,
@@ -38432,7 +38478,8 @@
         "burst": 2,
         "delay": 3,
         "minimum": 204800,
-        "homing": false
+        "homing": false,
+        "windup": 50
       },
       "gun:blackhawkcannon": {
         "effect": "damage",
@@ -38649,7 +38696,9 @@
         "burst": 1,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": true,
+        "affectsAllies": false,
+        "dislodge": true
       },
       "gun:soniczape": {
         "effect": "damage",
@@ -38680,7 +38729,9 @@
         "burst": 2,
         "delay": 3,
         "minimum": 0,
-        "homing": false
+        "homing": true,
+        "affectsAllies": false,
+        "dislodge": true
       },
       "gun:sabot": {
         "effect": "damage",
@@ -39749,7 +39800,7 @@
         "breach": true,
         "air": false,
         "ground": true,
-        "burst": 1,
+        "burst": 3,
         "delay": 3,
         "minimum": 0,
         "homing": true
