@@ -1471,6 +1471,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "opportunity",
           "bonus-unit",
           "crusher",
           "bombable"
@@ -1512,6 +1513,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "opportunity",
           "bonus-unit",
           "crusher",
           "turret",
@@ -1601,6 +1603,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "opportunity",
           "artillery",
           "bonus-unit",
           "crusher",
@@ -2202,6 +2205,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "light-wall",
           "insignificant",
           "wall",
           "bombable",
@@ -7056,6 +7060,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "light-wall",
           "insignificant",
           "wall",
           "bombable",
@@ -7076,6 +7081,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "light-wall",
           "insignificant",
           "wall",
           "bombable",
@@ -8040,6 +8046,7 @@
         "rateUp": 1,
         "rateDown": 0,
         "tags": [
+          "light-wall",
           "insignificant",
           "wall",
           "bombable",
